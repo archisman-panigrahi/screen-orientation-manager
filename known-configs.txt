@@ -82,3 +82,31 @@ hid-over-i2c 04F3:2AC1
 True
 N/A
 
+# HP x2 Detachable 10-p0XX
+Elan Touchpad
+SYNP1000:00 06CB:17AD
+
+True
+SYNP1000:00 06CB:17AD Stylus stylus
+
+# VT1018XC32
+N/A
+pointer:Goodix Capacitive TouchScreen
+
+True
+N/A
+
+# T100TAM
+Asus TouchPad
+SIS0817:00 0457:1071
+
+True
+N/A
+
+# 80NR
+N/A
+FTSC1000:00 2808:1015
+
+True
+FTSC1000:00 2808:1015 UNKNOWN stylus
+

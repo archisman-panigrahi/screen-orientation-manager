@@ -1,3 +1,9 @@
+screen-orientation-manager (1.5.5) noble; urgency=medium
+
+  * Add autodetect support for HP x2 Detachable 10-p0XX, VT1018XC32, Asus T100TAM and Lenovo Miix 300 (80NR)
+
+ -- Archisman Panigrahi <apandada1@gmail.com>  Thu, 31 Dec 2026 11:08:24 -0500
+
 screen-orientation-manager (1.5.4) noble; urgency=medium
 
   * Add Lenovo 10e tablet

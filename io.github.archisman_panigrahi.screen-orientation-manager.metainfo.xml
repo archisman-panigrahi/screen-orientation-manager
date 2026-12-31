@@ -18,6 +18,13 @@
     </ul>
   </description>
   <releases>
+    <release version="1.5.5" date="2026-12-31">
+      <description>
+        <ul>
+          <li>Add autodetect support for HP x2 Detachable 10-p0XX, VT1018XC32, Asus T100TAM and Lenovo Miix 300 (80NR)</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.5.4" date="2026-05-03">
       <description>
         <ul>

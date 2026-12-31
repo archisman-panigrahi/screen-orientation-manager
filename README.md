@@ -140,15 +140,19 @@ Devices supported by autodetect so far:
 
 - Aspire SW5-012 (Acer Aspire Switch 10)
 - Asus Transfromer Book T100HAN
+- Asus Transformer Book T100TAM
 - Blooguard (HP Chromebook x360 14a-ca0/14b-ca0)
 - Dell XPS 13 9365
 - Google Hana (Lenovo Chromebook 300e)
 - Google Scarlet (Acer Chromebook Tab 10)
 - Google Wormdingler (Lenovo Chromebook Duet 3)
+- HP x2 Detachable 10-p0XX
+- Lenovo IdeaPad Miix 300-10IBY (80NR)
 - MediaTek kodama sku288 board (Lenovo 10e Chromebook Tablet)
 - Linx Cherry Trail tablet
 - Microsoft Surface RT
 - Microsoft Surface 2
+- VT1018XC32
 
 
 ### Credits
