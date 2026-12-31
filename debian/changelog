@@ -1,8 +1,9 @@
-screen-orientation-manager (1.5.5) noble; urgency=medium
+screen-orientation-manager (1.6.0) noble; urgency=medium
 
   * Add autodetect support for HP x2 Detachable 10-p0XX, VT1018XC32, Asus T100TAM and Lenovo Miix 300 (80NR)
+  * Rotate the stylus eraser along with the stylus
 
- -- Archisman Panigrahi <apandada1@gmail.com>  Thu, 31 Dec 2026 11:08:24 -0500
+ -- Archisman Panigrahi <apandada1@gmail.com>  Thu, 31 Dec 2026 11:10:30 -0500
 
 screen-orientation-manager (1.5.4) noble; urgency=medium
 

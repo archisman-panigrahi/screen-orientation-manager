@@ -54,4 +54,12 @@ fi
 if [ ! -z "$4" ]
 then
     xinput set-prop "$4" 'Coordinate Transformation Matrix' $normal
+
+    # The eraser is a separate device named like the stylus, if there is one:
+    # "... stylus" -> "... eraser" (wacom), "... Pen (0)" -> "... Eraser (0)" (libinput)
+    eraser=$(printf '%s\n' "$4" | sed -e 's/ stylus$/ eraser/' -e 's/ Pen (\(.*\))$/ Eraser (\1)/')
+    if [ "$eraser" != "$4" ]
+    then
+        xinput set-prop "$eraser" 'Coordinate Transformation Matrix' $normal 2>/dev/null
+    fi
 fi

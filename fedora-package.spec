@@ -1,5 +1,5 @@
 Name:           screen-orientation-manager
-Version:        1.5.5
+Version:        1.6.0
 Release:        1%{?dist}
 Summary:        Screen Orientation Manager for X11
 
